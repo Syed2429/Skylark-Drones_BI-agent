@@ -26,6 +26,8 @@ import sys
 
 try:
     import pandas as pd
+import utils.transport
+import utils.session
 except ImportError:
     sys.exit("pandas is required:  python -m pip install pandas openpyxl")
 
